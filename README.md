@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/humaira-muqades-rana/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:ADD-YOUR-EMAIL">
+  <a href="mailto:humaramuqdes@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <img src="https://komarev.com/ghpvc/?username=Humaira-Muqades&style=for-the-badge&color=39D5FF" alt="Profile views">
 </p>
@@ -67,6 +67,7 @@ I work at the intersection of **applied AI research and production machine learn
 ## 🚀 Featured Projects
 
 ### 🛡️ SENTINEL — AI-Powered Cyber Defense Intelligence Platform
+
 > A seven-agent LangGraph pipeline that ingests raw security logs, correlates threats, and produces analyst-ready intelligence reports.
 
 **Stack:** LangGraph · Groq · Llama 3.3 70B · Streamlit · Python
@@ -84,9 +85,11 @@ Architected across five layers — input, frontend, AI, security, and output —
 ---
 
 ### 🎭 DeepFake Detection Benchmark
+
 > Comparative evaluation of deep learning architectures for synthetic media detection, from my PhD research.
 
 **Stack:** PyTorch · OpenCV · Timm · scikit-learn
+
 **Focus:** Cross-dataset generalization, ROC analysis, architecture comparison
 
 🔗 [Repository](https://github.com/Humaira-Muqades/deepfake-detection-benchmark)
@@ -94,6 +97,7 @@ Architected across five layers — input, frontend, AI, security, and output —
 ---
 
 ### ⚙️ DeepFake Detector API
+
 > Production deployment of the best-performing detection model — upload a video, get a verdict with confidence scoring.
 
 **Stack:** FastAPI · Docker · PyTorch · Streamlit
